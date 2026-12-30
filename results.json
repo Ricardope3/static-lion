@@ -1,0 +1,186 @@
+{
+ "right on new pictures %": 100.0,
+ "mean certainty there %": 99.84383916159199,
+ "static: mean certainty %": 76.17483372054681,
+ "static: share above 90 %": 34.660000000000004,
+ "static: share above 99 %": 8.61,
+ "static: names": {
+  "lion": 745,
+  "teapot": 4,
+  "mushroom": 16,
+  "umbrella": 392,
+  "hammer": 5032,
+  "violin": 785,
+  "bus": 14,
+  "snail": 12,
+  "banana": 3000
+ },
+ "static: lion mean %": 9.112395478143272,
+ "search for lion: questions, 20 tries": [
+  115,
+  233,
+  93,
+  121,
+  109,
+  167,
+  151,
+  238,
+  250,
+  250,
+  103,
+  160,
+  211,
+  169,
+  156,
+  150,
+  178,
+  228,
+  107,
+  145
+ ],
+ "search: certainty before %": [
+  2.166,
+  0.359,
+  2.818,
+  3.733,
+  35.917,
+  0.084,
+  3.475,
+  0.064,
+  0.013,
+  0.505,
+  12.294,
+  10.119,
+  0.103,
+  0.005,
+  0.336,
+  0.039,
+  28.672,
+  0.667,
+  73.599,
+  0.53
+ ],
+ "search: dots changed (of 576) median": 195.0,
+ "the static lion": {
+  "certainty": 99.99228751786846,
+  "questions": 115,
+  "answer": [
+   [
+    "lion",
+    99.992
+   ],
+   [
+    "banana",
+    0.005
+   ],
+   [
+    "umbrella",
+    0.002
+   ]
+  ]
+ },
+ "not on the list": {
+  "giraffe": {
+   "mean_certainty": 92.91562731370233,
+   "most": "violin",
+   "share": 80.9,
+   "above99": 59.199999999999996
+  },
+  "key": {
+   "mean_certainty": 92.94086861808589,
+   "most": "lion",
+   "share": 88.9,
+   "above99": 58.599999999999994
+  },
+  "boat": {
+   "mean_certainty": 94.94236113454005,
+   "most": "snail",
+   "share": 63.4,
+   "above99": 68.4
+  },
+  "cactus": {
+   "mean_certainty": 89.39953639082127,
+   "most": "mushroom",
+   "share": 70.4,
+   "above99": 43.1
+  },
+  "fish": {
+   "mean_certainty": 89.9670664479477,
+   "most": "lion",
+   "share": 76.0,
+   "above99": 43.0
+  }
+ },
+ "ten: right on new pictures %": 99.97777777777777,
+ "ten: fresh static called no idea %": 99.97,
+ "ten: the old static lion": [
+  [
+   "no idea",
+   94.423
+  ],
+  [
+   "lion",
+   5.554
+  ],
+  [
+   "banana",
+   0.023
+  ]
+ ],
+ "ten: the 20 old static lions called no idea": 20,
+ "ten: not on the list": {
+  "giraffe": {
+   "no_idea_share": 0.0,
+   "most": "violin",
+   "share": 79.9,
+   "mean_certainty": 93.53990685604167
+  },
+  "key": {
+   "no_idea_share": 0.0,
+   "most": "lion",
+   "share": 75.6,
+   "mean_certainty": 90.27928898326422
+  },
+  "boat": {
+   "no_idea_share": 3.1,
+   "most": "snail",
+   "share": 53.6,
+   "mean_certainty": 90.38716170047081
+  },
+  "cactus": {
+   "no_idea_share": 0.0,
+   "most": "mushroom",
+   "share": 69.9,
+   "mean_certainty": 89.21070643333692
+  },
+  "fish": {
+   "no_idea_share": 0.0,
+   "most": "lion",
+   "share": 68.6,
+   "mean_certainty": 89.82467173523793
+  }
+ },
+ "ten: search for lion again: reached": 20,
+ "ten: questions": [
+  385,
+  203,
+  193,
+  185,
+  256,
+  199,
+  212,
+  386,
+  303,
+  232,
+  354,
+  190,
+  292,
+  294,
+  228,
+  260,
+  338,
+  184,
+  271,
+  231
+ ]
+}

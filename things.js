@@ -1,0 +1,26 @@
+// things.js FOLDER : the nine things of the tray and five that are on no list, each white on black, 160 x 160. Own drawings
+const path=require('path'),fs=require('fs'),{createCanvas}=require('@napi-rs/canvas');
+const S={
+ lion(x){ // walking, seen from the side, 100 x 64
+  x.beginPath();x.moveTo(30,17);x.bezierCurveTo(45,20,62,17,76,19);x.bezierCurveTo(84,20,88,25,89,31);x.bezierCurveTo(95,28,99,20,96,10);x.bezierCurveTo(95,6,99,2,102,6);x.bezierCurveTo(106,20,101,33,90,38);
+  x.bezierCurveTo(90,44,94,50,92,60);x.lineTo(92,64);x.lineTo(82,64);x.lineTo(82,61);x.lineTo(85,59);x.bezierCurveTo(84,52,79,48,74,43);x.bezierCurveTo(73,50,71,54,72,64);x.lineTo(62,64);x.lineTo(62,61);x.lineTo(65,59);x.lineTo(64,43);
+  x.bezierCurveTo(56,45,50,45,45,44);x.lineTo(46,64);x.lineTo(35,64);x.lineTo(35,61);x.lineTo(38,59);x.lineTo(35,47);x.bezierCurveTo(33,52,28,55,25,64);x.lineTo(14,64);x.lineTo(14,61);x.lineTo(18,59);x.bezierCurveTo(20,52,22,49,22,45);
+  x.bezierCurveTo(14,45,12,41,11,35);x.bezierCurveTo(4,36,0,33,1,27);x.lineTo(1,23);x.bezierCurveTo(5,20,7,18,8,13);x.bezierCurveTo(9,8,12,8,13,9);x.bezierCurveTo(13,5,18,4,18,7);x.bezierCurveTo(24,5,29,10,30,17);x.closePath();x.fill()},
+ teapot(x){x.beginPath();x.ellipse(21,20,13,11,0,0,7);x.fill();x.fillRect(13,29,16,3);x.beginPath();x.ellipse(21,9.4,7,2.4,0,0,7);x.fill();x.beginPath();x.arc(21,5.6,2.3,0,7);x.fill();
+  x.beginPath();x.moveTo(10,17);x.quadraticCurveTo(5,17,3.4,9);x.lineTo(0,9);x.quadraticCurveTo(1,24,11,26);x.fill();x.lineWidth=3.2;x.beginPath();x.arc(34,18.5,6.4,-1.9,1.9);x.stroke()},
+ mushroom(x){x.beginPath();x.moveTo(0,17);x.bezierCurveTo(1,-5,35,-5,36,17);x.quadraticCurveTo(18,23,0,17);x.fill();x.beginPath();x.moveTo(13,17);x.quadraticCurveTo(14,26,10,33);x.quadraticCurveTo(18,36,26,33);x.quadraticCurveTo(22,26,23,17);x.fill()},
+ umbrella(x){x.beginPath();x.moveTo(0,18);x.bezierCurveTo(2,-3,36,-3,38,18);x.quadraticCurveTo(34.5,14,31,18);x.quadraticCurveTo(25,13,19,18);x.quadraticCurveTo(13,13,7,18);x.quadraticCurveTo(3.5,14,0,18);x.fill();x.fillRect(17.6,0,2.8,30);x.lineWidth=2.8;x.beginPath();x.arc(23,30,4,0,Math.PI);x.stroke()},
+ hammer(x){x.save();x.translate(18,17);x.rotate(.7);x.fillRect(-2.4,-10,4.8,30);x.fillRect(-11,-17,20,8);x.beginPath();x.moveTo(9,-17);x.quadraticCurveTo(16,-16,18,-9);x.quadraticCurveTo(12,-11,9,-9);x.fill();x.restore()},
+ violin(x){x.save();x.translate(15,25);x.rotate(.5);x.beginPath();x.moveTo(-2,-11);x.bezierCurveTo(-10,-11,-9.5,-3,-7,-1.5);x.bezierCurveTo(-4.6,1,-4.6,3.5,-7.6,5.5);x.bezierCurveTo(-12.5,9,-10,18,0,18);x.bezierCurveTo(10,18,12.5,9,7.6,5.5);x.bezierCurveTo(4.6,3.5,4.6,1,7,-1.5);x.bezierCurveTo(9.5,-3,10,-11,2,-11);x.fill();x.fillRect(-1.6,-25,3.2,16);x.fillRect(-3.6,-27,7.2,2.4);x.fillRect(-3.6,-23.4,7.2,2.2);x.beginPath();x.arc(0,-28,2.4,0,7);x.fill();x.restore()},
+ bus(x){x.beginPath();x.roundRect(0,3,40,20,3);x.fill();x.beginPath();x.arc(9,24,4.6,0,7);x.arc(31,24,4.6,0,7);x.fill()},
+ snail(x){x.beginPath();x.arc(22,14,12,0,7);x.fill();x.beginPath();x.moveTo(40,29);x.lineTo(6,29);x.bezierCurveTo(0,27,1,17,4,14);x.lineTo(1,6);x.lineTo(3,5.4);x.lineTo(6,13);x.lineTo(8,6);x.lineTo(10,6.6);x.lineTo(9,15);x.bezierCurveTo(10,20,12,23,18,23);x.fill()},
+ banana(x){x.beginPath();x.moveTo(1,4);x.lineTo(5,3);x.bezierCurveTo(8,19,20,24,37,18);x.lineTo(39,21);x.bezierCurveTo(26,34,3,30,1,4);x.fill()},
+};
+const U={
+ giraffe(x){x.beginPath();x.ellipse(20,40,12,6,-.15,0,7);x.fill();for(const a of [11,16,25,30])x.fillRect(a-1.3,40,2.6,24);x.beginPath();x.moveTo(27,42);x.lineTo(34,10);x.lineTo(38,10);x.lineTo(34,40);x.fill();x.beginPath();x.ellipse(40,9,6,2.8,.35,0,7);x.fill();x.fillRect(35,2,1.4,6);x.fillRect(38,2,1.4,6);x.lineWidth=1.4;x.beginPath();x.moveTo(8,38);x.lineTo(5,50);x.stroke()},
+ key(x){x.lineWidth=5;x.beginPath();x.arc(11,16,8,0,7);x.stroke();x.fillRect(19,13.5,30,5);x.fillRect(38,18,4,8);x.fillRect(45,18,4,6)},
+ boat(x){x.beginPath();x.moveTo(2,32);x.lineTo(44,32);x.lineTo(37,42);x.lineTo(9,42);x.fill();x.fillRect(21,2,2,30);x.beginPath();x.moveTo(25,3);x.lineTo(42,28);x.lineTo(25,28);x.fill();x.beginPath();x.moveTo(19,8);x.lineTo(19,28);x.lineTo(7,28);x.fill()},
+ cactus(x){x.lineCap='round';x.lineJoin='round';x.lineWidth=9;x.beginPath();x.moveTo(20,44);x.lineTo(20,7);x.stroke();x.lineWidth=6;x.beginPath();x.moveTo(20,30);x.lineTo(7,30);x.lineTo(7,18);x.stroke();x.beginPath();x.moveTo(20,25);x.lineTo(33,25);x.lineTo(33,12);x.stroke();x.lineCap='butt'},
+ fish(x){x.beginPath();x.ellipse(19,14,17,10,0,0,7);x.fill();x.beginPath();x.moveTo(32,14);x.lineTo(47,3);x.lineTo(43,14);x.lineTo(47,25);x.fill()}};
+const all={...S,...U};for(const n in all){const probe=createCanvas(160,160),p=probe.getContext('2d');p.fillStyle=p.strokeStyle='#fff';p.translate(30,30);all[n](p);const d=p.getImageData(0,0,160,160).data;let a=160,b=0,c=160,e=0;for(let y=0;y<160;y++)for(let x=0;x<160;x++)if(d[(y*160+x)*4+3]>99){a=Math.min(a,x);b=Math.max(b,x);c=Math.min(c,y);e=Math.max(e,y)}
+ const k=120/Math.max(b-a,e-c),v=createCanvas(160,160),q=v.getContext('2d');q.fillStyle='#000';q.fillRect(0,0,160,160);q.fillStyle=q.strokeStyle='#fff';q.translate(80,80);q.scale(k,k);q.translate(-(a+b)/2+30,-(c+e)/2+30);all[n](q);fs.writeFileSync(path.join(process.argv[2],n+'.png'),v.toBuffer('image/png'))}

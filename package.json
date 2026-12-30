@@ -1,0 +1,7 @@
+{
+  "name": "static-lion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The small network from the film \"The AI Is 99.99% Sure This Static Is a Lion\"",
+  "dependencies": { "@napi-rs/canvas": "^1.2.1" }
+}

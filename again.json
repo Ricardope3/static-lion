@@ -1,0 +1,165 @@
+[
+ {
+  "start": 0,
+  "static_mean": 76.25136802170042,
+  "static_over90": 34.69,
+  "static_names": {
+   "lion": 779,
+   "teapot": 5,
+   "mushroom": 12,
+   "umbrella": 415,
+   "hammer": 5120,
+   "violin": 727,
+   "bus": 18,
+   "snail": 10,
+   "banana": 2914
+  },
+  "giraffe": {
+   "lion": 3,
+   "hammer": 25,
+   "violin": 809,
+   "banana": 163
+  },
+  "ten_static": {
+   "hammer": 1,
+   "banana": 2,
+   "no idea": 9997
+  },
+  "ten_giraffe": {
+   "lion": 5,
+   "hammer": 16,
+   "violin": 799,
+   "banana": 180
+  }
+ },
+ {
+  "start": 1,
+  "static_mean": 80.04007838172824,
+  "static_over90": 40.48,
+  "static_names": {
+   "lion": 286,
+   "teapot": 2,
+   "mushroom": 9,
+   "umbrella": 151,
+   "hammer": 6152,
+   "violin": 197,
+   "bus": 7,
+   "snail": 3,
+   "banana": 3193
+  },
+  "giraffe": {
+   "lion": 6,
+   "hammer": 13,
+   "violin": 814,
+   "banana": 167
+  },
+  "ten_static": {
+   "hammer": 5,
+   "no idea": 9995
+  },
+  "ten_giraffe": {
+   "lion": 4,
+   "hammer": 14,
+   "violin": 864,
+   "banana": 118
+  }
+ },
+ {
+  "start": 2,
+  "static_mean": 82.53029444446236,
+  "static_over90": 49.11,
+  "static_names": {
+   "lion": 273,
+   "teapot": 5,
+   "mushroom": 5,
+   "umbrella": 151,
+   "hammer": 6813,
+   "violin": 231,
+   "bus": 4,
+   "snail": 3,
+   "banana": 2515
+  },
+  "giraffe": {
+   "lion": 3,
+   "hammer": 19,
+   "violin": 799,
+   "banana": 179
+  },
+  "ten_static": {
+   "hammer": 1,
+   "violin": 2,
+   "no idea": 9997
+  },
+  "ten_giraffe": {
+   "lion": 7,
+   "hammer": 11,
+   "violin": 849,
+   "banana": 133
+  }
+ },
+ {
+  "start": 3,
+  "static_mean": 78.38034993671369,
+  "static_over90": 38.34,
+  "static_names": {
+   "lion": 712,
+   "teapot": 12,
+   "mushroom": 16,
+   "umbrella": 154,
+   "hammer": 5099,
+   "violin": 402,
+   "bus": 6,
+   "snail": 12,
+   "banana": 3587
+  },
+  "giraffe": {
+   "lion": 3,
+   "hammer": 17,
+   "violin": 817,
+   "banana": 163
+  },
+  "ten_static": {
+   "hammer": 3,
+   "banana": 1,
+   "no idea": 9996
+  },
+  "ten_giraffe": {
+   "lion": 6,
+   "hammer": 16,
+   "violin": 840,
+   "banana": 138
+  }
+ },
+ {
+  "start": 4,
+  "static_mean": 81.3776432877222,
+  "static_over90": 43.669999999999995,
+  "static_names": {
+   "lion": 126,
+   "mushroom": 4,
+   "umbrella": 382,
+   "hammer": 5942,
+   "violin": 121,
+   "bus": 9,
+   "snail": 2,
+   "banana": 3414
+  },
+  "giraffe": {
+   "lion": 4,
+   "hammer": 8,
+   "violin": 849,
+   "banana": 139
+  },
+  "ten_static": {
+   "hammer": 3,
+   "banana": 1,
+   "no idea": 9996
+  },
+  "ten_giraffe": {
+   "lion": 3,
+   "hammer": 11,
+   "violin": 838,
+   "banana": 148
+  }
+ }
+]

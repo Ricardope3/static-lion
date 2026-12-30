@@ -1,0 +1,326 @@
+{
+ "all five agree %: things on the list": 99.8888888888889,
+ "all five agree %: static": 32.1,
+ "mean of five, certainty %": {
+  "list": 99.82447603494946,
+  "static": 68.88380032999675,
+  "giraffe": 91.3188851002798,
+  "key": 86.63155863121713,
+  "boat": 88.32834479068693,
+  "cactus": 83.29110640166289,
+  "fish": 84.12187644361298
+ },
+ "all five agree %: giraffe": 81.6,
+ "all five agree %: key": 71.7,
+ "all five agree %: boat": 68.7,
+ "all five agree %: cactus": 63.0,
+ "all five agree %: fish": 66.0,
+ "static lion, asked of five": [
+  [
+   "lion",
+   99.992
+  ],
+  [
+   "lion",
+   90.418
+  ],
+  [
+   "lion",
+   99.54
+  ],
+  [
+   "lion",
+   99.902
+  ],
+  [
+   "lion",
+   92.754
+  ]
+ ],
+ "giraffes, five answers each": [
+  [
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.984
+   ],
+   [
+    "violin",
+    99.99
+   ],
+   [
+    "violin",
+    99.997
+   ],
+   [
+    "violin",
+    99.998
+   ]
+  ],
+  [
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.999
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.996
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.979
+   ],
+   [
+    "violin",
+    99.974
+   ],
+   [
+    "violin",
+    99.97
+   ],
+   [
+    "violin",
+    99.998
+   ],
+   [
+    "violin",
+    99.896
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.979
+   ],
+   [
+    "violin",
+    99.731
+   ],
+   [
+    "violin",
+    99.861
+   ],
+   [
+    "violin",
+    99.992
+   ],
+   [
+    "violin",
+    99.981
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.996
+   ],
+   [
+    "violin",
+    99.989
+   ],
+   [
+    "violin",
+    99.984
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.996
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.985
+   ],
+   [
+    "violin",
+    98.093
+   ],
+   [
+    "violin",
+    99.998
+   ],
+   [
+    "violin",
+    99.997
+   ],
+   [
+    "violin",
+    99.775
+   ]
+  ],
+  [
+   [
+    "hammer",
+    54.656
+   ],
+   [
+    "violin",
+    65.535
+   ],
+   [
+    "banana",
+    49.372
+   ],
+   [
+    "violin",
+    48.135
+   ],
+   [
+    "banana",
+    66.886
+   ]
+  ],
+  [
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.999
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    100.0
+   ]
+  ],
+  [
+   [
+    "violin",
+    77.768
+   ],
+   [
+    "violin",
+    97.124
+   ],
+   [
+    "violin",
+    93.521
+   ],
+   [
+    "violin",
+    99.051
+   ],
+   [
+    "violin",
+    96.214
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.999
+   ],
+   [
+    "violin",
+    99.998
+   ],
+   [
+    "violin",
+    99.997
+   ],
+   [
+    "violin",
+    99.996
+   ],
+   [
+    "violin",
+    100.0
+   ]
+  ],
+  [
+   [
+    "violin",
+    99.999
+   ],
+   [
+    "violin",
+    99.999
+   ],
+   [
+    "violin",
+    100.0
+   ],
+   [
+    "violin",
+    99.988
+   ],
+   [
+    "violin",
+    99.991
+   ]
+  ],
+  [
+   [
+    "violin",
+    90.612
+   ],
+   [
+    "violin",
+    89.524
+   ],
+   [
+    "hammer",
+    94.486
+   ],
+   [
+    "violin",
+    98.782
+   ],
+   [
+    "violin",
+    98.301
+   ]
+  ]
+ ],
+ "raw scores static lion": {
+  "lion": 13.1,
+  "teapot": -1.64,
+  "mushroom": -7.01,
+  "umbrella": 2.33,
+  "hammer": -0.2,
+  "violin": -6.48,
+  "bus": 0.78,
+  "snail": -6.14,
+  "banana": 3.19
+ },
+ "raw lion score of real lions, mean, lowest": [
+  20.68131446838379,
+  5.003035545349121
+ ],
+ "raw scores + 1000 give the same percent": true,
+ "static lion, dots": {
+  "changed": 141,
+  "of": 576
+ }
+}
